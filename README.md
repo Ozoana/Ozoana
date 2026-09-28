@@ -1,5 +1,5 @@
 # Hi 👋, I'm Ahmad Pirdaus  
-🎓 I’m a student from Indonesia<br>🏫 Currently a Software Engineering student at SMKN 4 Banjarmasin <br>👨🏻‍💻I'm an avid learner who loves building things with code.<br>🌱 My journey in web development began with curiosity and has continued to grow.<br>🧩 I enjoy solving problems using logic and I love collaborating with others.<br>💻 Whether it's front-end or back-end logic, I'm always striving to improve.
+🎓 I’m a student from Indonesia<br>👨🏻‍💻I'm an avid learner who loves building things with code.<br>🌱 My journey in web development began with curiosity and has continued to grow.<br>🧩 I enjoy solving problems using logic and I love collaborating with others.<br>💻 Whether it's front-end or back-end logic, I'm always striving to improve.
 
 
 ## 🌐 Socials:
